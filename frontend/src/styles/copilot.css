@@ -1,0 +1,130 @@
+.copilot-page {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.copilot-hero {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.copilot-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 15px;
+  background: linear-gradient(135deg, #2563eb, #7c3aed);
+  color: white;
+  font-size: 25px;
+}
+
+.copilot-hero h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #111827;
+}
+
+.copilot-hero p {
+  margin: 5px 0 0;
+  color: #64748b;
+}
+
+.copilot-online {
+  margin-left: auto;
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #ecfdf5;
+  color: #047857;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.copilot-card {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 18px;
+  padding: 25px;
+  box-shadow: 0 8px 25px rgba(15, 23, 42, 0.06);
+}
+
+.copilot-suggestions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.copilot-suggestions button {
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  padding: 10px 13px;
+  border-radius: 9px;
+  cursor: pointer;
+  color: #334155;
+  font-size: 12px;
+}
+
+.copilot-suggestions button:hover {
+  background: #eef2ff;
+  border-color: #c7d2fe;
+}
+
+.copilot-answer {
+  padding: 18px;
+  background: #f8faff;
+  border: 1px solid #dbeafe;
+  border-radius: 12px;
+  margin-bottom: 18px;
+}
+
+.answer-label {
+  color: #4f46e5;
+  font-weight: 700;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.copilot-answer p {
+  margin: 0;
+  line-height: 1.6;
+  color: #334155;
+}
+
+.copilot-input {
+  display: flex;
+  gap: 12px;
+}
+
+.copilot-input textarea {
+  flex: 1;
+  resize: none;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  padding: 13px;
+  font-family: inherit;
+  outline: none;
+}
+
+.copilot-input textarea:focus {
+  border-color: #6366f1;
+}
+
+.copilot-input button {
+  align-self: flex-end;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 9px;
+  background: #2563eb;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.copilot-input button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}

@@ -1,0 +1,101 @@
+.complaints-page {
+  padding: 30px;
+  background: #f8fafc;
+  min-height: 100vh;
+}
+
+.complaints-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.complaints-header h1 {
+  margin: 0;
+  font-size: 28px;
+  color: #111827;
+}
+
+.complaints-header p {
+  margin-top: 8px;
+  color: #6b7280;
+}
+
+.complaint-count {
+  background: #eff6ff;
+  color: #2563eb;
+  padding: 10px 18px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.complaints-table-wrapper {
+  background: white;
+  border-radius: 14px;
+  overflow-x: auto;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.complaints-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.complaints-table th {
+  text-align: left;
+  padding: 16px;
+  background: #f1f5f9;
+  color: #475569;
+  font-size: 14px;
+}
+
+.complaints-table td {
+  padding: 16px;
+  border-top: 1px solid #e5e7eb;
+  color: #374151;
+}
+
+.complaints-table tr:hover {
+  background: #f8fafc;
+}
+
+.severity-badge,
+.priority-badge,
+.risk-badge {
+  display: inline-block;
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.severity-badge {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.priority-badge {
+  background: #fef3c7;
+  color: #d97706;
+}
+
+.risk-badge {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.empty-state {
+  background: white;
+  padding: 60px;
+  text-align: center;
+  border-radius: 14px;
+}
+
+.empty-state h2 {
+  color: #374151;
+}
+
+.empty-state p {
+  color: #6b7280;
+}
